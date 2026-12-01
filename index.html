@@ -123,6 +123,7 @@
   .form-input, .form-select, .form-textarea { width: 100%; padding: 12px 14px; border: 1.5px solid #ddd; border-radius: var(--r); font-family: var(--sans); font-size: .95rem; color: var(--dark); transition: border-color .2s; background: var(--white); }
   .form-input:focus, .form-select:focus, .form-textarea:focus { outline: none; border-color: var(--gold); }
   .form-textarea { resize: vertical; min-height: 130px; }
+  .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   .btn-submit { background: var(--navy); color: var(--white); font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 14px 32px; border: none; border-radius: var(--r); cursor: pointer; transition: background .2s; width: 100%; }
   .btn-submit:hover { background: var(--gold); color: var(--navy); }
   .contact-info h3 { font-family: var(--serif); font-size: 1.4rem; color: var(--navy); margin-bottom: 1rem; font-weight: normal; }
@@ -675,6 +676,27 @@
               </select>
             </div>
             <div class="form-group">
+              <label class="form-label">How did you hear about Ashar? *</label>
+              <select class="form-select" name="heard_about" required>
+                <option value="">Select one</option>
+                <option>LinkedIn</option>
+                <option>YouTube</option>
+                <option>Instagram</option>
+                <option>TikTok</option>
+                <option>The book (Invisible Ceilings)</option>
+                <option>Podcast</option>
+                <option>Speaking event or workshop</option>
+                <option>Referral from someone</option>
+                <option>Google search</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <!-- Spam trap: hidden from real visitors. Bots fill it in, and Formspree rejects those submissions. -->
+            <div class="hp-field" aria-hidden="true">
+              <label>Leave this field empty</label>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-group">
               <label class="form-label">Tell me about your event, team, or what you're working through *</label>
               <textarea class="form-textarea" name="message" required placeholder="The more detail you share, the better Ashar can respond…"></textarea>
             </div>
@@ -739,4 +761,4 @@
   window.addEventListener('load', () => { setTimeout(initFades, 100); });
 </script>
 </body>
-</html>
+</html>
