@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Breaking Invisible Ceilings | Ashar Saleem</title>
+<meta name="description" content="Ashar Saleem helps people who feel lost or held back see that they are allowed to go further, and figure out which way to go next. Book a free 30-minute call.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://breakinginvisibleceilings.com/">
+<meta property="og:title" content="Breaking Invisible Ceilings | Ashar Saleem">
+<meta property="og:description" content="Author of Invisible Ceilings and keynote speaker. Feeling held back? Book a free 30-minute call with Ashar.">
+<meta property="og:image" content="https://breakinginvisibleceilings.com/ashar.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
@@ -222,7 +229,7 @@
       <div class="fade-in">
         <div class="hero-eyebrow">Ashar Saleem · Author · Speaker · Coach</div>
         <h1>You Were Built for More.<br><em>It's Time to Act Like It.</em></h1>
-        <p class="hero-sub">Ashar Saleem helps capable professionals, leaders, and teams break the invisible ceilings holding them back in their professional careers.</p>
+        <p class="hero-sub">Ashar Saleem helps people who feel lost or held back see that they're allowed to go further, and figure out which way to go next. For individuals, leaders, and teams.</p>
         <div class="hero-btns">
           <a href="https://asharbsaleem-design.github.io/BIC-Audit/" target="_blank" class="btn-gold">Take the Free Ceiling Audit</a>
           <a href="#" class="btn-outline" onclick="return showPage('speaking')">Book Ashar to Speak</a>
@@ -657,9 +664,9 @@
 <div class="page" id="page-call">
   <section style="background:var(--navy);padding:5rem 2rem 3rem;">
     <div class="container">
-      <p class="hero-eyebrow" style="color:var(--gold);">Free Discovery Call</p>
-      <h1 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:var(--white);font-weight:normal;line-height:1.2;max-width:700px;">Let's Talk About Where You Want to Go</h1>
-      <p style="color:rgba(255,255,255,0.75);margin-top:1rem;max-width:560px;">A free 30-minute call with Ashar. No pitch, no pressure. Just a real conversation about your career.</p>
+      <p class="hero-eyebrow" style="color:var(--gold);">Free 30-Minute Call</p>
+      <h1 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:var(--white);font-weight:normal;line-height:1.2;max-width:700px;">Let's Find What's Been Holding You Back</h1>
+      <p style="color:rgba(255,255,255,0.75);margin-top:1rem;max-width:560px;">A free 30-minute call with Ashar. No pitch, no pressure. Just an honest conversation about where you are and which way to go next.</p>
     </div>
   </section>
   <section class="section">
@@ -667,14 +674,14 @@
       <div class="call-grid">
         <div>
           <p class="section-eyebrow">Who This Is For</p>
-          <h2 class="section-title" style="font-size:clamp(1.5rem,2.5vw,2rem);">If Something Feels Off in Your Career, Start Here.</h2>
+          <h2 class="section-title" style="font-size:clamp(1.5rem,2.5vw,2rem);">If Something's Been Holding You Back, Start Here.</h2>
           <ul class="call-points">
-            <li>You want to grow in your role, but you're not moving up the way you should be.</li>
-            <li>You're thinking about your next move and you're not sure what it should be.</li>
-            <li>You're looking for a new job and want a plan that actually works.</li>
-            <li>You just feel like something's holding you back, and you want to figure out what.</li>
+            <li>You feel like you're meant for more than where you are right now.</li>
+            <li>Something keeps holding you back, at work, in your confidence, or in your relationships, and you can't quite say what it is.</li>
+            <li>You're at a crossroads and you don't know which way to go next.</li>
+            <li>You keep hitting the same wall, no matter how hard you try.</li>
           </ul>
-          <p style="color:var(--mid);line-height:1.8;margin-bottom:1.5rem;">On the call, we'll look at where you are, where you want to go, and whether working together makes sense. If it doesn't, you'll still leave with a clearer picture than you came in with.</p>
+          <p style="color:var(--mid);line-height:1.8;margin-bottom:1.5rem;">Years ago, my best friend pointed me in a direction I never would've picked myself, and it changed my life. That's what this call is. We'll name the ceiling, look at where it came from, and figure out your first small step past it. If working together makes sense after that, I'll tell you. If it doesn't, you'll still leave with a clearer picture than you came in with.</p>
           <div class="call-note"><strong>📹 One thing:</strong> please join with your camera on. It helps us have a real conversation.</div>
         </div>
         <div>
@@ -768,7 +775,7 @@
           </div>
           <div style="margin-top:2rem;padding:1.5rem;background:var(--navy);border-radius:4px;border-top:3px solid var(--gold);">
             <p style="font-size:.85rem;font-weight:700;color:var(--gold);margin-bottom:.4rem;">Rather Just Talk?</p>
-            <p style="font-size:.85rem;color:rgba(255,255,255,0.8);margin-bottom:1rem;">Skip the form and grab a free 30-minute call with Ashar. Pick a time that works for you.</p>
+            <p style="font-size:.85rem;color:rgba(255,255,255,0.8);margin-bottom:1rem;">Skip the form. Grab a free 30-minute call and we'll figure out what's been holding you back.</p>
             <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;" onclick="return showPage('call')">Book a Free Call</a>
           </div>
           <div style="margin-top:1.5rem;padding:1.5rem;background:var(--cream);border-radius:4px;border-top:3px solid var(--gold);">
@@ -836,6 +843,9 @@
     // Direct link: breakinginvisibleceilings.com/#book-a-call opens the booking page
     if (location.hash === '#book-a-call' || location.hash === '#call') showPage('call');
     setTimeout(initFades, 100);
+  });
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#book-a-call' || location.hash === '#call') showPage('call');
   });
 </script>
 </body>
