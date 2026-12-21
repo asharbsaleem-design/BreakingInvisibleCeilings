@@ -176,6 +176,19 @@
     .section { padding: 3.5rem 1.5rem; }
     .proof-bar { gap: 1.2rem; }
   }
+
+  /* Book a Call page */
+  .call-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; align-items: start; }
+  .call-points { list-style: none; margin: 1.5rem 0 2rem; }
+  .call-points li { position: relative; padding-left: 1.6rem; margin-bottom: 1rem; color: var(--mid); line-height: 1.7; }
+  .call-points li::before { content: ""; position: absolute; left: 0; top: .6rem; width: 8px; height: 8px; background: var(--gold); border-radius: 50%; }
+  .call-note { background: var(--cream); border-top: 3px solid var(--gold); border-radius: 4px; padding: 1.2rem 1.4rem; font-size: .9rem; color: var(--mid); line-height: 1.7; }
+  .call-note strong { color: var(--navy); }
+  .call-embed { background: var(--white); border-radius: 4px; box-shadow: 0 2px 16px rgba(0,0,0,0.07); min-height: 640px; overflow: hidden; }
+  .call-embed-loading { padding: 3rem 2rem; text-align: center; color: var(--mid); font-size: .95rem; }
+  .call-fallback { margin-top: 1rem; font-size: .85rem; color: var(--mid); text-align: center; }
+  .call-fallback a { color: var(--navy); font-weight: 700; text-decoration: underline; }
+  @media (max-width: 900px) { .call-grid { grid-template-columns: 1fr; gap: 2rem; } .call-embed { min-height: 560px; } }
 </style>
 </head>
 <body>
@@ -193,7 +206,8 @@
     <a href="#" onclick="return showPage('programs')" data-page="programs">Programs</a>
     <a href="#" onclick="return showPage('book')" data-page="book">Book</a>
     <a href="arise.html">Free Workbook</a>
-    <a href="#" onclick="return showPage('contact')" class="nav-cta">Get in Touch</a>
+    <a href="#" onclick="return showPage('contact')" data-page="contact">Contact</a>
+    <a href="#" onclick="return showPage('call')" class="nav-cta">Book a Free Call</a>
   </div>
   <button class="nav-toggle" onclick="toggleNav()" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -450,7 +464,8 @@
     <div class="container fade-in">
       <p class="section-eyebrow">Individual Coaching</p>
       <h2 class="section-title">You Don't Need More Motivation. You Need to See the Ceiling.</h2>
-      <p style="font-size:1.05rem;color:var(--mid);max-width:680px;line-height:1.8;margin-bottom:3rem;">Coaching with Ashar is built around one question: what is the invisible ceiling that keeps showing up in your career, your relationships, or your sense of what's possible? Once you can see it clearly - and understand where it came from - you can break through it. That's the work.</p>
+      <p style="font-size:1.05rem;color:var(--mid);max-width:680px;line-height:1.8;margin-bottom:1.2rem;">Coaching with Ashar is built around one question: what is the invisible ceiling that keeps showing up in your career, your relationships, or your sense of what's possible? Once you can see it clearly - and understand where it came from - you can break through it. That's the work.</p>
+      <p style="font-size:1rem;color:var(--navy);max-width:680px;line-height:1.8;margin-bottom:3rem;"><strong>Not sure which one fits?</strong> Every coaching relationship starts with a free 30-minute call. <a href="#" onclick="return showPage('call')" style="color:var(--navy);font-weight:700;text-decoration:underline;">Book yours here</a>.</p>
       <div class="cards" style="margin-top:2rem;">
         <div class="card">
           <span class="tag tag-navy" style="margin-bottom:.8rem;">Single Session</span>
@@ -458,7 +473,7 @@
           <p>A focused 90-minute 1:1 to map your current invisible ceiling across the five ARISE domains. You leave with a clear picture of where the ceiling shows up, your dominant archetype, and three priority shifts.</p>
           <div class="price">CA$250</div>
           <div class="price-sub">90 min · Virtual · Includes worksheet + session notes</div>
-          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showContact('Coaching')">Book a Session</a>
+          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showPage('call')">Book a Free Call First</a>
         </div>
         <div class="card card-featured">
           <div class="card-badge">Flagship</div>
@@ -468,7 +483,7 @@
           <p style="font-size:.85rem;color:var(--mid);margin-top:.6rem;margin-bottom:1rem;">10 sessions · Full ARISE workbook · Archetype deep-dive · Between-session accountability · Email access throughout</p>
           <div class="price">CA$2,000</div>
           <div class="price-sub">10 x 45-60 min sessions over 60 days</div>
-          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showContact('Coaching')">Start the Journey</a>
+          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showPage('call')">Start With a Free Call</a>
         </div>
         <div class="card">
           <span class="tag tag-navy" style="margin-bottom:.8rem;">Ongoing</span>
@@ -638,6 +653,44 @@
 </div>
 
 <!-- PAGE: CONTACT -->
+<!-- PAGE: BOOK A CALL -->
+<div class="page" id="page-call">
+  <section style="background:var(--navy);padding:5rem 2rem 3rem;">
+    <div class="container">
+      <p class="hero-eyebrow" style="color:var(--gold);">Free Discovery Call</p>
+      <h1 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:var(--white);font-weight:normal;line-height:1.2;max-width:700px;">Let's Talk About Where You Want to Go</h1>
+      <p style="color:rgba(255,255,255,0.75);margin-top:1rem;max-width:560px;">A free 30-minute call with Ashar. No pitch, no pressure. Just a real conversation about your career.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="call-grid">
+        <div>
+          <p class="section-eyebrow">Who This Is For</p>
+          <h2 class="section-title" style="font-size:clamp(1.5rem,2.5vw,2rem);">If Something Feels Off in Your Career, Start Here.</h2>
+          <ul class="call-points">
+            <li>You want to grow in your role, but you're not moving up the way you should be.</li>
+            <li>You're thinking about your next move and you're not sure what it should be.</li>
+            <li>You're looking for a new job and want a plan that actually works.</li>
+            <li>You just feel like something's holding you back, and you want to figure out what.</li>
+          </ul>
+          <p style="color:var(--mid);line-height:1.8;margin-bottom:1.5rem;">On the call, we'll look at where you are, where you want to go, and whether working together makes sense. If it doesn't, you'll still leave with a clearer picture than you came in with.</p>
+          <div class="call-note"><strong>📹 One thing:</strong> please join with your camera on. It helps us have a real conversation.</div>
+        </div>
+        <div>
+          <div class="call-embed" id="cal-discovery-call"><div class="call-embed-loading">Loading the calendar…</div></div>
+          <p class="call-fallback">Calendar not loading? <a href="https://cal.com/breakinginvisibleceilings/discovery-call" target="_blank" rel="noopener">Book directly here</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-brand">Breaking Invisible Ceilings</div>
+    <div class="footer-tagline">"You Were Built for More. Act Like It."</div>
+    <div class="footer-copy">© 2026 Ashar Saleem · BreakingInvisibleCeilings.com</div>
+  </footer>
+</div>
+
 <div class="page" id="page-contact">
   <section style="background:var(--navy);padding:5rem 2rem 3rem;">
     <div class="container">
@@ -713,7 +766,12 @@
             <a href="https://www.youtube.com/@LeadwithAshar" target="_blank" class="social-link"><div class="social-icon">▶</div>YouTube</a>
             <a href="https://www.tiktok.com/@asharsaleem.official" target="_blank" class="social-link"><div class="social-icon">♪</div>TikTok</a>
           </div>
-          <div style="margin-top:2rem;padding:1.5rem;background:var(--cream);border-radius:4px;border-top:3px solid var(--gold);">
+          <div style="margin-top:2rem;padding:1.5rem;background:var(--navy);border-radius:4px;border-top:3px solid var(--gold);">
+            <p style="font-size:.85rem;font-weight:700;color:var(--gold);margin-bottom:.4rem;">Rather Just Talk?</p>
+            <p style="font-size:.85rem;color:rgba(255,255,255,0.8);margin-bottom:1rem;">Skip the form and grab a free 30-minute call with Ashar. Pick a time that works for you.</p>
+            <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;" onclick="return showPage('call')">Book a Free Call</a>
+          </div>
+          <div style="margin-top:1.5rem;padding:1.5rem;background:var(--cream);border-radius:4px;border-top:3px solid var(--gold);">
             <p style="font-size:.85rem;font-weight:700;color:var(--navy);margin-bottom:.4rem;">FREE Ceiling Audit</p>
             <p style="font-size:.85rem;color:var(--mid);">Not sure where to start? <a href="https://asharbsaleem-design.github.io/BIC-Audit/" target="_blank" style="color:var(--navy);font-weight:700;text-decoration:underline;">Take the free Invisible Ceiling Audit</a> to map where your ceiling shows up, then work through it with the <a href="arise.html" style="color:var(--navy);font-weight:700;text-decoration:underline;">free ARISE Workbook</a>.</p>
           </div>
@@ -738,7 +796,23 @@
     window.scrollTo(0, 0);
     document.getElementById('nav-links').classList.remove('open');
     setTimeout(initFades, 50);
+    if (id === 'call') loadCalEmbed();
     return false;
+  }
+  // Cal.com booking embed - loads the first time the Book a Call page opens
+  let calLoaded = false;
+  function loadCalEmbed() {
+    if (calLoaded) return;
+    calLoaded = true;
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    document.getElementById('cal-discovery-call').innerHTML = '';
+    Cal("init", "discovery-call", { origin: "https://app.cal.com" });
+    Cal.ns["discovery-call"]("inline", {
+      elementOrSelector: "#cal-discovery-call",
+      config: { layout: "month_view", theme: "light" },
+      calLink: "breakinginvisibleceilings/discovery-call",
+    });
+    Cal.ns["discovery-call"]("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#1A2E4A" } }, hideEventTypeDetails: false, layout: "month_view" });
   }
   function showContact(type) {
     showPage('contact');
@@ -758,7 +832,11 @@
       activePage.querySelectorAll('.fade-in:not(.visible)').forEach(el => observer.observe(el));
     }
   }
-  window.addEventListener('load', () => { setTimeout(initFades, 100); });
+  window.addEventListener('load', () => {
+    // Direct link: breakinginvisibleceilings.com/#book-a-call opens the booking page
+    if (location.hash === '#book-a-call' || location.hash === '#call') showPage('call');
+    setTimeout(initFades, 100);
+  });
 </script>
 </body>
 </html>
