@@ -58,7 +58,13 @@
     background: var(--copper); color: var(--charcoal);
     font-size: 16px; font-weight: 700; text-decoration: none;
   }
-  .save:active { transform: scale(0.99); }
+  .save:active, .book:active { transform: scale(0.99); }
+  .book {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    margin: 12px 0 20px; min-height: 54px; border-radius: 6px;
+    border: 1.5px solid var(--copper); color: var(--copper);
+    font-size: 16px; font-weight: 700; text-decoration: none;
+  }
   .links { list-style: none; margin: 0; padding: 0; }
   .links a {
     display: flex; align-items: center; gap: 14px; min-height: 64px;
@@ -95,6 +101,10 @@
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0"/><path d="M16 19h6"/><path d="M19 16v6"/><path d="M6 21v-2a4 4 0 0 1 4 -4h4"/></svg>
     Save contact
   </a>
+  <a class="book" href="https://breakinginvisibleceilings.com/call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/></svg>
+    Book a free call
+  </a>
 
   <ul class="links">
     <li><a href="tel:+16478942434">
@@ -102,9 +112,9 @@
       <span class="txt"><span class="label">Call</span><span class="value">(647) 894-2434</span></span>
       <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7l-10 10"/><path d="M8 7h9v9"/></svg>
     </a></li>
-    <li><a href="mailto:ashar@breakinginvisibleceilings.com">
+    <li><a href="mailto:hello@breakinginvisibleceilings.com">
       <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"/><path d="M3 7l9 6l9 -6"/></svg>
-      <span class="txt"><span class="label">Email</span><span class="value">ashar@<wbr>breakinginvisibleceilings.com</span></span>
+      <span class="txt"><span class="label">Email</span><span class="value">hello@<wbr>breakinginvisibleceilings.com</span></span>
       <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7l-10 10"/><path d="M8 7h9v9"/></svg>
     </a></li>
     <li><a href="https://www.breakinginvisibleceilings.com">
