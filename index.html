@@ -184,6 +184,18 @@
     .proof-bar { gap: 1.2rem; }
   }
 
+  /* Work With Me page */
+  .offer-card { background: var(--white); border-radius: 4px; padding: 2.4rem; box-shadow: 0 2px 16px rgba(0,0,0,0.08); border-top: 4px solid var(--gold); display: flex; flex-direction: column; align-items: flex-start; }
+  .offer-card h3 { font-family: var(--serif); font-size: 1.6rem; color: var(--navy); font-weight: normal; line-height: 1.3; margin-bottom: .8rem; }
+  .offer-card > p { font-size: .98rem; color: var(--mid); line-height: 1.75; }
+  .offer-list { list-style: none; margin: 1.3rem 0 1.6rem; }
+  .offer-list li { position: relative; padding-left: 1.5rem; margin-bottom: .7rem; font-size: .95rem; color: var(--mid); line-height: 1.65; }
+  .offer-list li::before { content: ""; position: absolute; left: 0; top: .55rem; width: 8px; height: 8px; background: var(--gold); border-radius: 50%; }
+  .offer-list strong { color: var(--navy); }
+  .offer-prices { width: 100%; margin-top: auto; border-top: 1px solid #e6e1d6; padding: 1.2rem 0 1.4rem; }
+  .offer-price-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .95rem; color: var(--mid); padding: .2rem 0; }
+  .offer-price-row strong { font-size: 1.15rem; color: var(--navy); white-space: nowrap; }
+
   /* Book a Call page */
   .call-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; align-items: start; }
   .call-points { list-style: none; margin: 1.5rem 0 2rem; }
@@ -209,8 +221,7 @@
   <div class="nav-links" id="nav-links">
     <a href="#" onclick="return showPage('home')" class="active" data-page="home">Home</a>
     <a href="#" onclick="return showPage('about')" data-page="about">About</a>
-    <a href="#" onclick="return showPage('speaking')" data-page="speaking">Speaking</a>
-    <a href="#" onclick="return showPage('programs')" data-page="programs">Programs</a>
+    <a href="#" onclick="return showPage('work')" data-page="work">Work With Me</a>
     <a href="#" onclick="return showPage('book')" data-page="book">Book</a>
     <a href="arise.html">Free Workbook</a>
     <a href="#" onclick="return showPage('contact')" data-page="contact">Contact</a>
@@ -232,7 +243,7 @@
         <p class="hero-sub">Ashar Saleem helps people who feel lost or held back see that they're allowed to go further, and figure out which way to go next. For individuals, leaders, and teams.</p>
         <div class="hero-btns">
           <a href="https://asharbsaleem-design.github.io/BIC-Audit/" target="_blank" class="btn-gold">Take the Free Ceiling Audit</a>
-          <a href="#" class="btn-outline" onclick="return showPage('speaking')">Book Ashar to Speak</a>
+          <a href="#" class="btn-outline" onclick="return showPage('work')">Work With Me</a>
         </div>
       </div>
       <div class="hero-photo">
@@ -283,16 +294,16 @@
       <h2 class="section-title">Choose Your Path Forward</h2>
       <div class="cards">
         <div class="card">
-          <div class="card-icon">🎤</div>
-          <h3>Speaking</h3>
-          <p>Keynotes and team workshops that shift how people think about performance, visibility, and leadership. For conferences, L&amp;D programs, ERGs, and corporate events.</p>
-          <a href="#" class="card-link" onclick="return showPage('speaking')">View Speaking Options →</a>
+          <div class="card-icon">🎯</div>
+          <h3>1:1 Coaching</h3>
+          <p>One focused session to find what's holding you back, at work, in your confidence, or in your relationships. You leave with a written plan and a clear next step.</p>
+          <a href="#" class="card-link" onclick="return showPage('work')">See 1:1 Coaching →</a>
         </div>
         <div class="card">
-          <div class="card-icon">🎯</div>
-          <h3>Coaching</h3>
-          <p>One-on-one coaching built around the ARISE framework. For professionals who are ready to stop waiting and start leading at the next level.</p>
-          <a href="#" class="card-link" onclick="return showPage('programs')">Explore Coaching →</a>
+          <div class="card-icon">🎤</div>
+          <h3>Talks &amp; Workshops</h3>
+          <p>For organizations whose most reliable people are being overlooked. A 60-minute talk or a hands-on workshop for your team, conference, or ERG.</p>
+          <a href="#" class="card-link" onclick="return showPage('work')">See Talks &amp; Workshops →</a>
         </div>
         <div class="card">
           <div class="card-icon">📘</div>
@@ -341,12 +352,12 @@
           <p class="section-eyebrow">Credentials</p>
           <div class="cred-grid">
             <div class="cred-item"><div class="cred-label">Author</div><div class="cred-value">#1 Amazon Canada · Business Writing<br>Invisible Ceilings</div></div>
-            <div class="cred-item"><div class="cred-label">Certifications</div><div class="cred-value">PMP · CSM<br>Toastmasters Member</div></div>
+            <div class="cred-item"><div class="cred-label">Certifications</div><div class="cred-value">PMP · CSM</div></div>
             <div class="cred-item"><div class="cred-label">Speaker</div><div class="cred-value">Keynote & Workshop<br>Toronto but available WorldWide</div></div>
             <div class="cred-item"><div class="cred-label">Experience</div><div class="cred-value">15+ Years Enterprise<br>Project Leadership</div></div>
           </div>
           <div style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
-            <a href="#" class="btn-gold" onclick="return showPage('speaking')">View Speaking</a>
+            <a href="#" class="btn-gold" onclick="return showPage('work')">Work With Me</a>
             <a href="#" style="border:1.5px solid var(--navy);color:var(--navy);padding:13px 28px;border-radius:var(--r);font-size:13px;letter-spacing:1px;text-transform:uppercase;display:inline-block;" onclick="return showPage('contact')">Get in Touch</a>
           </div>
         </div>
@@ -360,244 +371,87 @@
   </footer>
 </div>
 
-<!-- PAGE: SPEAKING -->
-<div class="page" id="page-speaking">
+<!-- PAGE: WORK WITH ME -->
+<div class="page" id="page-work">
   <section style="background:var(--navy);padding:5rem 2rem 3rem;">
     <div class="container">
-      <div style="display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;">
-        <div>
-          <p class="hero-eyebrow" style="color:var(--gold);">Speaking</p>
-          <h1 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:var(--white);font-weight:normal;max-width:700px;line-height:1.2;">A Room Leaves Differently After This Talk.</h1>
-          <p style="color:rgba(255,255,255,0.75);margin-top:1rem;max-width:580px;">Keynotes and workshops that don't just inspire - they shift how people see themselves and the ceiling they've been operating under. Based in Toronto, Canada. Available worldwide.</p>
-          <div style="margin-top:2rem;">
-            <a href="#" class="btn-gold" onclick="return showPage('contact')">Book Ashar to Speak</a>
-          </div>
-        </div>
-        <div id="speaking-photo-wrap" style="position:relative;">
-          <img id="speaking-photo-img" src="speaking.jpg" alt="Ashar Saleem on stage" style="width:100%;height:360px;object-fit:cover;border-radius:4px;display:block;" onerror="this.style.display='none';document.getElementById('speaking-photo-placeholder').style.display='flex';">
-          <div id="speaking-photo-placeholder" style="display:none;width:100%;height:360px;background:rgba(255,255,255,0.07);border-radius:4px;border:1.5px dashed rgba(201,168,76,0.4);flex-direction:column;align-items:center;justify-content:center;gap:.8rem;">
-            <div style="font-size:2.5rem;opacity:.4;">📸</div>
-            <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(201,168,76,0.5);">Upload speaking.jpg to show your stage photo</div>
-          </div>
-        </div>
-      </div>
+      <p class="hero-eyebrow" style="color:var(--gold);">Work With Me</p>
+      <h1 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:var(--white);font-weight:normal;max-width:700px;line-height:1.2;">Two Ways to Work Together</h1>
+      <p style="color:rgba(255,255,255,0.75);margin-top:1rem;max-width:600px;">One for you. One for your team. Both start with seeing the ceiling, then figuring out how to get past it.</p>
     </div>
   </section>
-  <section class="section">
-    <div class="container fade-in">
-      <p class="section-eyebrow">Offerings</p>
-      <h2 class="section-title">What Ashar Delivers</h2>
-      <div class="nonprofit-note">
+  <section class="section section-cream">
+    <div class="container">
+      <div class="corp-grid">
+        <div class="offer-card">
+          <span class="tag tag-gold">For You · 1:1 Coaching</span>
+          <h3>The Next Step Session</h3>
+          <p>You know you can go further, but you can't see which way to go. We'll find what's holding you back, at work, in your confidence, or in your relationships, and work out your next step together.</p>
+          <ul class="offer-list">
+            <li><strong>A 90-minute call with Ashar</strong>, one-on-one and online</li>
+            <li><strong>A written action plan</strong> made for you, so you know what to do next</li>
+            <li><strong>A 30-minute follow-up</strong> two weeks later, to see what moved</li>
+          </ul>
+          <div class="offer-prices">
+            <div class="offer-price-row"><span>Everything above</span><strong>CA$200</strong></div>
+          </div>
+          <a href="#" class="btn-gold" onclick="return showPage('call')">Start With a Free Call</a>
+        </div>
+        <div class="offer-card">
+          <span class="tag tag-navy">For Your Team · Corporate</span>
+          <h3>Break Your Invisible Ceiling</h3>
+          <p>Your most reliable people are often the ones being overlooked. This session helps them see what's holding them back, and helps managers see who they've been missing.</p>
+          <ul class="offer-list">
+            <li><strong>60-minute talk</strong> for conferences, ERG events, all-hands, or a lunch-and-learn</li>
+            <li><strong>Half-day workshop</strong> with breakouts, workbooks, and an action plan for each person</li>
+            <li><strong>In person or virtual.</strong> Based in Toronto, available worldwide</li>
+          </ul>
+          <div class="offer-prices">
+            <div class="offer-price-row"><span>60-minute talk</span><strong>CA$1,500</strong></div>
+            <div class="offer-price-row"><span>Half-day workshop</span><strong>From CA$3,000</strong></div>
+            <div class="offer-price-row"><span>Full day</span><strong>Ask for a quote</strong></div>
+          </div>
+          <a href="#" class="btn-gold" onclick="return showContact('Talk or Workshop')">Ask About Your Team</a>
+        </div>
+      </div>
+      <div class="nonprofit-note" style="background:var(--white);margin-bottom:0;">
         <strong>Nonprofits, hospitals, and community organizations:</strong> Reduced rates are available for registered charities, healthcare institutions, and community service organizations. Mention your organization type when you inquire and Ashar will work with your budget.
       </div>
-      <div class="offering">
-        <div>
-          <span class="tag tag-navy">Keynote</span>
-          <h3>Invisible Ceilings</h3>
-          <p>The signature 60 minute talk. Challenges audiences to stop explaining their plateau and start understanding it using the ARISE framework and the four ceiling archetypes. Attendees leave with their archetype, a first shift, and a practical next move.</p>
-          <p style="font-size:.85rem;color:var(--mid);margin-top:.8rem;"><strong>Best for:</strong> Conferences, leadership summits, ERG events, corporate all-hands, professional associations.</p>
-        </div>
-        <div class="offering-meta">
-          <div class="offering-price">CA$500 – $1,500</div>
-          <div class="offering-detail">60 min · In-person or virtual</div>
-          <div style="margin-top:1rem;"><a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;" onclick="return showContact('Speaking Inquiry')">Book This Talk</a></div>
-        </div>
-      </div>
-      <div class="offering">
-        <div>
-          <span class="tag tag-gold">Workshop</span>
-          <h3>Break Your Invisible Ceiling</h3>
-          <p>A half-day or full-day facilitated experience for teams. Participants work through their ceiling archetype, map patterns across the ARISE domains, and build an individual action plan. Includes participant workbooks, facilitated breakouts, and a post-workshop resource kit.</p>
-          <p style="font-size:.85rem;color:var(--mid);margin-top:.8rem;"><strong>Best for:</strong> HR and L&D initiatives, management teams, leadership development programs, ERG cohorts.</p>
-        </div>
-        <div class="offering-meta">
-          <div class="offering-price">CA$2,000 – $6,000</div>
-          <div class="offering-detail">Half-day or full-day</div>
-          <div style="margin-top:1rem;"><a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;" onclick="return showPage('contact')">Inquire</a></div>
-        </div>
-      </div>
-      <!-- PARKED: Leadership Blindspots (restore later)
-      <div class="offering">
-        <div>
-          <span class="tag tag-navy">Senior Leadership</span>
-          <h3>Leadership Blindspots</h3>
-          <p>A targeted one-on-one 90-120 minute session for senior leaders and C-suite teams. Explores the patterns that quietly undermine leadership effectiveness around diversity of perspective, psychological safety, and the organizational ceilings leaders unknowingly reinforce.</p>
-          <p style="font-size:.85rem;color:var(&#8211;mid);margin-top:.8rem;"><strong>Best for:</strong> SLT off-sites, board development sessions, executive retreats.</p>
-        </div>
-        <div class="offering-meta">
-          <div class="offering-price">CA$2,500 – $5,000</div>
-          <div class="offering-detail">90-120 min + Q&A</div>
-          <div style="margin-top:1rem;"><a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;" onclick="return showPage('contact')">Inquire</a></div>
-        </div>
-      </div>
-      -->
     </div>
   </section>
-  <section class="section section-cream">
-    <div class="container fade-in">
-      <p class="section-eyebrow">Every Talk Includes</p>
-      <h2 class="section-title">What's Always Included</h2>
-      <div class="cards">
-        <div class="card"><h3>Pre-Event Prep</h3><p>A 30-minute audience prep call to tailor the talk to your group's context, industry, and specific challenge.</p></div>
-        <div class="card"><h3>Print Materials</h3><p>ARISE one-pager, reflection cards, and question cards. Print-ready files delivered ahead of your event.</p></div>
-        <div class="card"><h3>Post-Event Support</h3><p>A LinkedIn post recapping the event and tagging your organization. Permission to share a short event recap video.</p></div>
-      </div>
-    </div>
-  </section>
-  <div class="cta-banner">
-    <div class="container">
-      <h2>Ready to Book?</h2>
-      <p>Tell Ashar about your event - date, audience size, and what you're trying to shift. He reads and responds to every inquiry personally.</p>
-      <a href="#" class="btn-gold" onclick="return showPage('contact')">Send a Speaking Inquiry</a>
-    </div>
-  </div>
-  <footer>
-    <div class="footer-brand">Breaking Invisible Ceilings</div>
-    <div class="footer-tagline">"You Were Built for More. Act Like It."</div>
-    <div class="footer-copy">© 2026 Ashar Saleem · BreakingInvisibleCeilings.com</div>
-  </footer>
-</div>
-
-<!-- PAGE: PROGRAMS -->
-<div class="page" id="page-programs">
-  <section style="background:var(--navy);padding:5rem 2rem 3rem;">
-    <div class="container">
-      <p class="hero-eyebrow" style="color:var(--gold);">Programs</p>
-      <h1 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:var(--white);font-weight:normal;max-width:700px;line-height:1.2;">Whether You're an Individual or a Team - There's a Path Here.</h1>
-      <p style="color:rgba(255,255,255,0.75);margin-top:1rem;max-width:620px;">From one-on-one coaching to full corporate engagements, every BIC program is built around the same core idea: you have to see the ceiling before you can break through it.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container fade-in">
-      <p class="section-eyebrow">Individual Coaching</p>
-      <h2 class="section-title">You Don't Need More Motivation. You Need to See the Ceiling.</h2>
-      <p style="font-size:1.05rem;color:var(--mid);max-width:680px;line-height:1.8;margin-bottom:1.2rem;">Coaching with Ashar is built around one question: what is the invisible ceiling that keeps showing up in your career, your relationships, or your sense of what's possible? Once you can see it clearly - and understand where it came from - you can break through it. That's the work.</p>
-      <p style="font-size:1rem;color:var(--navy);max-width:680px;line-height:1.8;margin-bottom:3rem;"><strong>Not sure which one fits?</strong> Every coaching relationship starts with a free 30-minute call. <a href="#" onclick="return showPage('call')" style="color:var(--navy);font-weight:700;text-decoration:underline;">Book yours here</a>.</p>
-      <div class="cards" style="margin-top:2rem;">
-        <div class="card">
-          <span class="tag tag-navy" style="margin-bottom:.8rem;">Single Session</span>
-          <h3>Ceiling Audit Session</h3>
-          <p>A focused 90-minute 1:1 to map your current invisible ceiling across the five ARISE domains. You leave with a clear picture of where the ceiling shows up, your dominant archetype, and three priority shifts.</p>
-          <div class="price">CA$250</div>
-          <div class="price-sub">90 min · Virtual · Includes worksheet + session notes</div>
-          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showPage('call')">Book a Free Call First</a>
-        </div>
-        <div class="card card-featured">
-          <div class="card-badge">Flagship</div>
-          <span class="tag tag-gold" style="margin-bottom:.8rem;">60-Day Program</span>
-          <h3>Invisible Ceiling Transformation</h3>
-          <p>The flagship engagement. Over 60 days, you and Ashar work through the full ARISE framework moving from ceiling awareness to deliberate shift to a new level of operation.</p>
-          <p style="font-size:.85rem;color:var(--mid);margin-top:.6rem;margin-bottom:1rem;">10 sessions · Full ARISE workbook · Archetype deep-dive · Between-session accountability · Email access throughout</p>
-          <div class="price">CA$2,000</div>
-          <div class="price-sub">10 x 45-60 min sessions over 60 days</div>
-          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showPage('call')">Start With a Free Call</a>
-        </div>
-        <div class="card">
-          <span class="tag tag-navy" style="margin-bottom:.8rem;">Ongoing</span>
-          <h3>Advisory Partnership</h3>
-          <p>For professionals who've completed the 60-Day program and want continued accountability and strategic thinking partnership. Monthly sessions focused on the next ceiling.</p>
-          <div class="price">CA$500 / month</div>
-          <div class="price-sub">2 sessions/month · Rolling monthly commitment</div>
-          <a href="#" class="btn-gold" style="font-size:12px;padding:10px 18px;display:inline-block;" onclick="return showContact('Coaching')">Inquire</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="section section-cream">
-    <div class="container fade-in" style="text-align:center;max-width:640px;margin:0 auto;">
-      <p class="section-eyebrow">Not Ready Yet?</p>
-      <h2 class="section-title">Start for Free</h2>
-      <p style="color:var(--mid);line-height:1.8;margin-bottom:1.5rem;">Download the free ARISE Workbook. Ten pages that walk you through all five steps, so you can name your ceiling, trace where it came from, and take your first small step this week.</p>
-      <a href="arise.html" class="btn-gold">Get the Free Workbook</a>
-    </div>
-  </section>
-  <div style="background:var(--navy);padding:2rem;text-align:center;">
-    <p style="color:rgba(255,255,255,0.5);font-size:11px;letter-spacing:3px;text-transform:uppercase;">Corporate &amp; Team Programs</p>
-  </div>
   <section class="section">
     <div class="container fade-in">
       <p class="section-eyebrow">For Organizations</p>
-      <h2 class="section-title">Your People Aren't the Problem. Their Ceiling Is.</h2>
-      <p style="font-size:1rem;color:var(--mid);max-width:680px;line-height:1.8;margin-bottom:2rem;">Organizations invest millions in talent acquisition and almost nothing in helping that talent break through the invisible patterns that cap their performance. BIC programs change that.</p>
-      <div class="nonprofit-note">
-        <strong>Nonprofits, hospitals, and community organizations:</strong> Reduced rates are available for registered charities, healthcare institutions, and community service organizations. Mention your organization type when you inquire and Ashar will work with your budget.
+      <h2 class="section-title">Included With Every Talk and Workshop</h2>
+      <div class="cards">
+        <div class="card"><h3>Before</h3><p>A 30-minute prep call to shape the session around your group, your industry, and what you want to change.</p></div>
+        <div class="card"><h3>During</h3><p>An ARISE one-pager, reflection cards, and question cards. Print-ready files are sent to you ahead of the event.</p></div>
+        <div class="card"><h3>After</h3><p>A LinkedIn post recapping the event and tagging your organization. Permission to share a short event recap video.</p></div>
       </div>
-      <div class="corp-grid" style="margin-top:2rem;">
-        <div class="corp-card">
-          <span class="tag tag-navy" style="margin-bottom:.8rem;">Keynote</span>
-          <h3>Invisible Ceilings Keynote</h3>
-          <p>The signature talk. Introduces the Invisible Ceilings concept, the four archetypes, and the ARISE framework to your whole team or conference audience. Every attendee leaves with a first shift they can make this week.</p>
-          <a href="#" class="card-link" onclick="return showPage('speaking')">Details &amp; pricing →</a>
-        </div>
-        <div class="corp-card">
-          <span class="tag tag-gold" style="margin-bottom:.8rem;">Workshop</span>
-          <h3>Break Your Invisible Ceiling</h3>
-          <p>A half-day or full-day facilitated workshop. Teams identify their ceiling archetype, map their patterns, and leave with individual action plans and the ARISE Workbook.</p>
-          <a href="#" class="card-link" onclick="return showPage('speaking')">Details &amp; pricing →</a>
-        </div>
-      </div>
-      <!-- PARKED (restore later): original corporate grid incl. Leadership Blindspots Session and 6-Module BIC Program
-      <div class="corp-grid" style="margin-top:2rem;">
-        <div class="corp-card">
-          <span class="tag tag-navy" style="margin-bottom:.8rem;">Keynote</span>
-          <h3>Invisible Ceilings Keynote</h3>
-          <p>A 30-45 minute talk that sets the frame for the Invisible Ceilings concept, introduces the four archetypes, and delivers the ARISE framework to your entire team or conference audience. Followed by 60 minute of Q&A with the audience./p>
-          <div class="price" style="margin-top:1rem;">CA$1,500 – $2,500</div>
-          <div class="price-sub">Kick-offs · All-hands · Conferences · ERG panels</div>
-        </div>
-        <div class="corp-card">
-          <span class="tag tag-gold" style="margin-bottom:.8rem;">Workshop</span>
-          <h3>Break Your Invisible Ceiling</h3>
-          <p>A half-day or full-day facilitated workshop. Teams identify their ceiling archetype, map their patterns, and leave with individual action plans and workbooks.</p>
-          <div class="price" style="margin-top:1rem;">CA$2,500 – $6,000</div>
-          <div class="price-sub">Management cohorts · Team off-sites · L&D programs</div>
-        </div>
-        <div class="corp-card">
-          <span class="tag tag-navy" style="margin-bottom:.8rem;">Senior Leadership</span>
-          <h3>Leadership Blindspots Session</h3>
-          <p>A senior-level facilitated session for SLT and executive teams. Explores leadership patterns that suppress team performance and create organizational ceilings leaders don't see.</p>
-          <div class="price" style="margin-top:1rem;">CA$3,500 – $5,000</div>
-          <div class="price-sub">Executive retreats · SLT off-sites · Board development</div>
-        </div>
-        <div class="corp-card" style="border-top-color:var(&#8211;navy);">
-          <span class="tag tag-navy" style="margin-bottom:.8rem;">Full Series</span>
-          <h3>6-Module BIC Program</h3>
-          <p>The complete corporate experience. Six facilitated modules over 6-12 weeks covering all four ceiling domains. Includes pre-work, participant materials, accountability, and a final cohort presentation.</p>
-          <div class="price" style="margin-top:1rem;">Custom Pricing</div>
-          <div class="price-sub">High-potential programs · ERG leadership development · Enterprise L&D</div>
-        </div>
-      </div>
-      -->
-    </div>
-  </section>
-  <section class="section section-cream">
-    <div class="container fade-in">
-      <p class="section-eyebrow">Why BIC</p>
-      <h2 class="section-title">Why Organizations Choose This Work</h2>
       <div class="why-grid">
         <div class="why-item">
-          <div class="why-num">20+</div>
+          <div class="why-num">15+</div>
           <h4>Years Enterprise Experience</h4>
-          <p>The ARISE framework was built from observing capable professionals in real enterprise environments - not from a research paper.</p>
+          <p>The ARISE framework was built from observing capable professionals in real enterprise environments.</p>
         </div>
         <div class="why-item">
           <div class="why-num">48h</div>
           <h4>First Moves in 48 Hours</h4>
-          <p>Every session ends with specific, actionable shifts participants can make in their current roles. No waiting for transformation.</p>
+          <p>Every session ends with specific steps people can take in the role they already have.</p>
         </div>
         <div class="why-item">
           <div class="why-num">∞</div>
           <h4>Built for Diverse Teams</h4>
-          <p>Ashar's own journey gives him a distinct lens on barriers that intersect with culture, identity, and systemic environment.</p>
+          <p>Ashar's own journey gives him a distinct lens on barriers that intersect with culture, identity, and environment.</p>
         </div>
       </div>
     </div>
   </section>
   <div class="cta-banner">
     <div class="container">
-      <h2>Let's Build Something Together</h2>
-      <p>Every engagement starts with a conversation about your goals and what success looks like. Ashar responds within one business day.</p>
-      <a href="#" class="btn-gold" onclick="return showPage('contact')">Inquire About Programs</a>
+      <h2>Not Ready Yet? Start for Free.</h2>
+      <p>The ARISE Workbook walks you through all five steps in ten pages, so you can name your ceiling and take your first small step this week.</p>
+      <a href="arise.html" class="btn-gold">Get the Free Workbook</a>
     </div>
   </div>
   <footer>
@@ -727,9 +581,8 @@
               <label class="form-label">What are you reaching out about? *</label>
               <select class="form-select" name="inquiry_type" required>
                 <option value="">Select an inquiry type</option>
-                <option>Speaking Inquiry</option>
-                <option>Coaching</option>
-                <option>Corporate Programs</option>
+                <option>1:1 Coaching</option>
+                <option>Talk or Workshop</option>
                 <option>Book Order</option>
                 <option>General</option>
                 <option>Other</option>
@@ -765,7 +618,7 @@
         </div>
         <div class="contact-info">
           <h3>Other Ways to Connect</h3>
-          <p>Whether you're looking to book a speaker, start coaching, explore a program, or ask a question - this is the right place to start.</p>
+          <p>Whether you're looking to start 1:1 coaching, bring a talk or workshop to your team, or ask a question - this is the right place to start.</p>
           <p style="font-size:.9rem;color:var(--mid);">Based in Toronto, Ontario. Serving clients globally.</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/asharbsaleem/" target="_blank" class="social-link"><div class="social-icon">in</div>LinkedIn</a>
@@ -842,11 +695,13 @@
   window.addEventListener('load', () => {
     // Direct link: breakinginvisibleceilings.com/#book-a-call opens the booking page
     if (location.hash === '#book-a-call' || location.hash === '#call') showPage('call');
+    if (location.hash === '#work') showPage('work');
     setTimeout(initFades, 100);
   });
   window.addEventListener('hashchange', () => {
     if (location.hash === '#book-a-call' || location.hash === '#call') showPage('call');
+    if (location.hash === '#work') showPage('work');
   });
 </script>
 </body>
-</html>
+</html>
